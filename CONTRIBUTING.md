@@ -1,73 +1,49 @@
 # Contributing to SQLoot
 
-Thank you for your interest in contributing! This document provides guidelines for contributing to SQLoot projects.
+Thanks for contributing.
 
-## Getting Started
+## Workflow
 
-1. Fork the repository
-2. Clone your fork
-3. Create a feature branch: `git checkout -b feat/your-feature`
-4. Make your changes
-5. Submit a pull request
+1. Create a feature branch from `main`
+2. Implement focused, reviewable changes
+3. Run local checks
+4. Open a PR and request review
 
-## Development Setup
+## Local Checks
 
-### Prerequisites
-
-- [Bun](https://bun.sh) (latest)
-- Git
-
-### Install dependencies
+Use the repository's standard verification command (typically one of):
 
 ```bash
-bun install
+bun verify
+bun run verify
 ```
 
-### Run quality checks
+If the repository includes Rust code, also run:
 
 ```bash
-bun run check
+cargo fmt --all
+cargo test
 ```
 
-## Code Style
+## Engineering Standards
 
-We use **Biome** for linting and formatting. Configuration is in `biome.json`.
+- Prefer Bun tooling over npm/pnpm
+- Prefer Biome for formatting/linting where configured
+- Keep TypeScript strict and avoid `any` unless justified
+- Add/update tests for behavior changes
+- Update docs when behavior or public API changes
 
-```bash
-# Format code
-bun run format
+## Pull Requests
 
-# Lint code
-bun run lint
-```
+- Keep PR scope small and explicit
+- Link related issue(s)
+- Document any breaking change
+- Resolve all review comments before merge
 
-## Commit Messages
+## Security
 
-Use clear, descriptive commit messages:
-
-- `feat: add user authentication`
-- `fix: resolve memory leak in sync`
-- `docs: update API documentation`
-- `refactor: simplify data layer`
-
-## Pull Request Process
-
-1. Ensure all checks pass
-2. Update documentation if needed
-3. Request review from maintainers
-4. Address feedback
+For vulnerabilities, do not use public issues. Follow `SECURITY.md`.
 
 ## Code of Conduct
 
-Please read our [Code of Conduct](CODE_OF_CONDUCT.md).
-
-## Questions?
-
-Open a discussion or reach out via issues.
-
----
-
-<div align="center">
-  <a href="https://github.com/enterprises/ownCTRL"><img src="https://img.shields.io/badge/©️_2026-ownCTRL™-333?style=flat&labelColor=ddd" alt="© 2026 ownCTRL™"/></a>
-  <a href="https://github.com/miccy"><img src="https://img.shields.io/badge/⚙️_Maintained_with_🩶_by-%40miccy-333?style=flat&labelColor=ddd" alt="Maintained by @miccy"/></a>
-</div>
+See `CODE_OF_CONDUCT.md`.

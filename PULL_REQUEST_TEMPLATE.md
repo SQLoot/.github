@@ -1,22 +1,27 @@
-## Description
+## Summary
 
-<!-- Brief description of changes -->
+<!-- What changed and why -->
 
-## Type of Change
+## Scope
 
 - [ ] Bug fix
-- [ ] New feature
+- [ ] Feature
+- [ ] Refactor
+- [ ] Docs
+- [ ] CI/Tooling
 - [ ] Breaking change
-- [ ] Documentation update
-- [ ] Refactoring
 
-## Checklist
+## Verification
 
-- [ ] Code follows project style guidelines
-- [ ] Tests pass locally (`bun run check`)
-- [ ] Documentation updated (if applicable)
-- [ ] No secrets or sensitive data included
+- [ ] I ran the repository verification command successfully (`bun verify` or repo equivalent)
+- [ ] I added/updated tests where needed
+- [ ] I updated docs where needed
 
-## Related Issues
+## Governance
 
-<!-- Link any related issues: Fixes #123 -->
+- [ ] No secrets or credentials introduced
+- [ ] CODEOWNERS-relevant changes requested proper reviewers
+
+## Linked Issues
+
+<!-- Fixes #123 -->
