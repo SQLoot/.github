@@ -16,10 +16,12 @@
 
 ## ⚡ Why SQLoot
 
-- 🔒 Sovereign-by-design local-first data infrastructure.
-- ⚙️ Bun-first and SQLite-compatible runtime direction.
-- 📊 Evidence-driven engineering via reproducible benchmarks.
-- 🧩 Evolu-compatible now.
+- 🌍 Grow the local-first community and make the ecosystem easier to discover and adopt.
+- 🛠️ Build practical tools and a robust CLI for developers and operators.
+- ⚡ Push performance in critical paths with Zig/Rust and systems-level optimizations.
+- 🧩 Keep Evolu compatibility while delivering upgrades and upstream-ready improvements.
+- 🧪 Run experiments, publish benchmarks, and propose new local-first specs where needed.
+- 🤖 Advance local-first collaboration patterns for AI agents.
 
 ## 🤝 Foundation: Evolu
 
@@ -36,43 +38,40 @@ Credit where it belongs: huge respect to [evoluhq](https://github.com/evoluhq) a
 | Track | Role | Current State |
 |---|---|---|
 | `evolu-plan-b` | Evolu-compatible Bun + Biome baseline | Public rollout |
-| `core` | SQLoot-native runtime foundations (Rust, Zig) | Planning |
+| `core` | SQLoot-native runtime foundations (Rust/Zig) | Planning |
 | `bench-suite` | Reproducible benchmark harness | WIP |
-| `relays` | Evolu-compatible relay implementations (TS, Rust, BEAM, Elysia) | WIP |
-| `lootbox` | CLI umbrella & tools (Rust) | WIP |
+| `relays` | Evolu-compatible relay implementations (Bun+Elysia/Rust/BEAM) | WIP |
+| `lootbox` | CLI umbrella, TUI, tools (Rust) | WIP |
 | `blind-cloud` | Encrypted cloud transport experiments (vault/relay/repacker) | Research |
 | `local-first` | Community forum, blog, wiki, guides | TBD |
 | `loot-cms` | File-based CMS, editor, sync storage | Research |
-| `loot-ops` | Org-wide Nix/IaC/CI platform glue for repos | Private |
+| `loot-ops` | Org-wide platform glue for repos (Nix/IaC/CI) | Private |
 | `website` | Landing page, docs, bench measurements, stats | WIP |
 | `knowledge` | Obsidian KB, planning, issues, research | Internal |
 
 Public docs and public APIs are opening in phases as each track stabilizes.
 
-## 🗺️ 2026 Roadmap (WIP Checklist)
+## 🗺️ 2026 Roadmap (WIP)
 
-### Milestone - Track Progress
+### Milestone Progress (as of March 1, 2026)
 
-- [x] 🧩 Evolu-based Bun-first baseline established
-- [x] 📦 Public track for `evolu-plan-b` prepared
-- [ ] 🧪 Benchmark harness foundation running in `bench-suite` (~45%)
-- [ ] 📈 Stable regression gates with p50/p95/throughput/memory evidence
-- [ ] 🏗️ SQLoot core bootstrap beyond skeleton phase
-- [ ] 🔐 Relay and transport hardening to public-ready operations
-- [ ] 🔌 Priority integrations (TanStack Start, Tauri, Astro) (~70%)
-- [ ] 🧩 Evolu compatibility and stabilization (~90%)
-- [ ] 📊 Benchmark reliability and CI evidence (~45%)
-- [ ] 🧱 SQLoot core bootstrap (~20%)
-- [ ] 🌐 Relay and transport hardening (~30%)
-- [ ] 🔌 Priority integrations (~20%)
+- [x] 📦 Public track for `evolu-plan-b` prepared (100%)
+- [x] 🧩 Evolu-based Bun-first baseline established (95%)
+- [ ] 🔌 Priority integrations (TanStack Start, Tauri, Astro) (75%)
+- [ ] 🧪 Benchmark harness foundation in `bench-suite` (45%)
+- [ ] 📊 Regression evidence gates (p50/p95/throughput/memory) (40%)
+- [ ] 🌐 Relay and transport hardening (`relays`, `blind-cloud`) (30%)
+- [ ] 🧱 SQLoot core bootstrap (`core`) (20%)
+- [ ] 🛠️ `lootbox` CLI baseline (scope, commands, packaging) (25%)
+- [ ] 📚 Public docs and evidence surfaces (`website`, `local-first`) (35%)
 
 ## 🎯 Next 4 Weeks
 
-1. Ship stable relay-sync benchmark lane with report schema v1.
-2. Deliver real finance reference workload for both demo and benchmark use.
-3. Finalize benchmark integration SDK/API for external app and framework lanes.
-4. Close bench reliability gaps (driver parity, scenario coverage, regression policy).
-5. Publish clearer public docs and benchmark evidence surfaces.
+1. Lock `evolu-plan-b` public baseline: keep CI green, tighten docs, and close rollout gaps.
+2. Ship `bench-suite` baseline lanes with reproducible report schema and first regression thresholds.
+3. Stabilize integration lanes for TanStack Start, Tauri, and Astro with actionable smoke outputs.
+4. Define and run relay hardening matrix for reconnect/load/failure handling in `relays`.
+5. Ship `lootbox` CLI v0 scope and first operator commands for workspace/bootstrap + benchmark flows.
 
 ## 🤝 Contributing
 
@@ -88,4 +87,3 @@ For responsible disclosure, see [SECURITY](https://github.com/SQLoot/.github/blo
   <a href="https://github.com/enterprises/ownCTRL"><img src="https://img.shields.io/badge/©️_2026-ownCTRL™-333?style=flat&labelColor=ddd" alt="© 2026 ownCTRL™"/></a>
   <a href="https://github.com/miccy"><img src="https://img.shields.io/badge/⚙️_Maintained_with_🩶_by-%40miccy-333?style=flat&labelColor=ddd" alt="Maintained by @miccy"/></a>
 </div>
-
