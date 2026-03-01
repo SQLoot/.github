@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="../branding/sqloot-banner.svg" alt="SQLoot banner" width="100%" style="max-width: 900px;" />
+  <img src="../branding/sqloot-banner.svg" alt="SQLoot banner" width="900" />
 </div>
 
 <p align="center">
