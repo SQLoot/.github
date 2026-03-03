@@ -15,7 +15,9 @@ This repository defines public defaults used across SQLoot repositories:
 ## Repository structure
 
 ```text
-.github/
+.
+├── .github/
+│   └── dependabot.yml
 ├── ISSUE_TEMPLATE/
 ├── workflow-templates/
 ├── profile/
@@ -23,6 +25,7 @@ This repository defines public defaults used across SQLoot repositories:
 ├── CODEOWNERS
 ├── CODE_OF_CONDUCT.md
 ├── CONTRIBUTING.md
+├── FUNDING.yml
 ├── PULL_REQUEST_TEMPLATE.md
 ├── SECURITY.md
 └── SUPPORT.md

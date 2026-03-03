@@ -10,7 +10,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Public_rollout-WIP-f59e0b?style=flat-square" alt="Public rollout WIP" />
   <img src="https://img.shields.io/badge/Built_on-Evolu-1f6feb?style=flat-square" alt="Foundation Evolu" />
-  <img src="https://img.shields.io/badge/Bun-first-v1.3.10-111827?style=flat-square&logo=bun&logoColor=white" alt="Bun-first runtime" />
+  <img src="https://img.shields.io/badge/Bun-first%20%7C%20v1.3.10-111827?style=flat-square&logo=bun&logoColor=white" alt="Bun-first | v1.3.10" />
 </p>
 
 ## Why SQLoot
@@ -23,16 +23,16 @@ Current strategy:
 - ship measurable improvements in SQLoot-owned tracks
 - expose benchmark evidence and operational runbooks publicly
 
-## Public Repositories
+## Repository Links
 
-| Repository | Purpose | Current focus |
-| --- | --- | --- |
-| [`evolu-plan-b`](https://github.com/SQLoot/evolu-plan-b) | Evolu-compatible Bun + Biome baseline | Integrations hardening, `Electrobun` bootstrap (P0) |
-| [`bench-suite`](https://github.com/SQLoot/bench-suite) | Reproducible benchmark harness | Regression gates, comparable matrix outputs |
-| [`relays`](https://github.com/SQLoot/relays) | Evolu-compatible relay implementations | Compatibility + hardening lanes |
-| [`website`](https://github.com/SQLoot/website) | Public docs and product web surfaces | Docs + benchmark visibility |
-| [`sqloot.github.io`](https://github.com/SQLoot/sqloot.github.io) | Deployment target for public pages | Stable publishing surface |
-| [`awesome-local-first`](https://github.com/SQLoot/awesome-local-first) | Curated local-first ecosystem list | Curation baseline and taxonomy |
+| Repository | Link status | Purpose | Current focus |
+| --- | --- | --- | --- |
+| [`evolu-plan-b`](https://github.com/SQLoot/evolu-plan-b) | Available | Evolu-compatible Bun + Biome baseline | Integrations hardening, `Electrobun` bootstrap (P0) |
+| `bench-suite` | Link removed (not publicly available) | Reproducible benchmark harness | Regression gates, comparable matrix outputs |
+| `relays` | Link removed (not publicly available) | Evolu-compatible relay implementations | Compatibility + hardening lanes |
+| `website` | Link removed (not publicly available) | Public docs and product web surfaces | Docs + benchmark visibility |
+| `SQLoot.github.io` | Link removed (not publicly available) | Deployment target for public pages | Stable publishing surface |
+| `awesome-local-first` | Link removed (not publicly available) | Curated local-first ecosystem list | Curation baseline and taxonomy |
 
 ## 2026 Delivery Priorities
 
